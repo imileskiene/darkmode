@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --primary-color:white;
+    --secondary-color:black;
+}
+
+.dark-theme{
+    --primary-color:black;
+    --secondary-color:white; 
+}
+
+.container{
+    height: 100vh;
+    position: relative;
+    background: var(--primary-color);
+    
+}
+
+.container button{
+    border: 2px solid var(--secondary-color);
+    box-shadow: 0 -2px 20px 10px var(--secondary-color);
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    font-size: 24px;
+cursor: pointer;
+}
