@@ -13,7 +13,7 @@ This project was created for learning purposes by following a tutorial by [DEV](
 
 ## Live Demo
 
-👉 [View Live Demo](https://imileskiene.github.io/todo/)  
+👉 [View Live Demo](https://imileskiene.github.io/darkmode/)  
 
 ---
 
